@@ -1,4 +1,4 @@
-# Binary Classification with Imbalanced Data
+# Classification with Imbalanced Data
 
 _**Early project (2023).** I wrote this as one long notebook before moving into industry. I've kept it to show my starting point and left the analysis as-is. I now structure projects as modular, reusable Python code. See [my current project](https://github.com/jadonc121/causal-inference) for what that looks like._
 
